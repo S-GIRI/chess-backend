@@ -1,0 +1,21 @@
+# Node
+node_modules/
+dist/
+sample/
+
+# TypeScript build artifacts (IMPORTANT)
+*.js
+*.js.map
+*.d.ts
+*.d.ts.map
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
